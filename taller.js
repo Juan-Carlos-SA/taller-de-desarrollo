@@ -8,4 +8,6 @@ function sumar(a,b) {
 const restar=(a,b)=>{
     a-b
 }
+
+console.log(restar(8,4));
 console.log(sumar(2,4));
